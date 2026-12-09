@@ -1,0 +1,113 @@
+{
+ "case_id": "CASE-0750",
+ "prompt_version": "v1",
+ "model_requested": "claude-opus-5-5",
+ "model_served": "claude-opus-5-5",
+ "fallback_used": false,
+ "effort": null,
+ "generated_with": "claude-code-session",
+ "generated_at": "2026-12-09T13:44:09Z",
+ "stop_reason": null,
+ "usage": null,
+ "estimated_cost_usd": null,
+ "narrative": {
+  "who": [
+   {
+    "text": "David W Jones, born April 5, 1999, is a retail customer with a ZIP code of 11201 and a Medium risk rating.",
+    "citations": [
+     "KYC-00903649"
+    ]
+   },
+   {
+    "text": "He holds one account at the bank, account ending 3269.",
+    "citations": [
+     "KYC-00903649"
+    ]
+   }
+  ],
+  "what": [
+   {
+    "text": "The bank's transaction monitoring system flagged four large cash transactions, totaling $48,906.43.",
+    "citations": [
+     "CASE-0750"
+    ]
+   },
+   {
+    "text": "The transactions were $11,994.06, $26,361.71, $7,155.84 and $3,394.82.",
+    "citations": [
+     "ACT-262171",
+     "ACT-262261",
+     "ACT-262312",
+     "ACT-260094"
+    ]
+   }
+  ],
+  "when": [
+   {
+    "text": "The cash transactions took place between April 5, 2026 and July 13, 2026.",
+    "citations": [
+     "CASE-0750"
+    ]
+   },
+   {
+    "text": "The first was on April 5, 2026 and the largest on May 12, 2026.",
+    "citations": [
+     "ACT-262171",
+     "ACT-262261"
+    ]
+   },
+   {
+    "text": "The last two came three days apart, on July 10, 2026 and July 13, 2026.",
+    "citations": [
+     "ACT-262312",
+     "ACT-260094"
+    ]
+   }
+  ],
+  "where": [
+   {
+    "text": "The cash transactions were spread across three branches: MIA01, ORL01 and MIA02.",
+    "citations": [
+     "CASE-0750"
+    ]
+   },
+   {
+    "text": "The first and last transactions were at branch MIA01, the largest at branch ORL01, and the third at branch MIA02.",
+    "citations": [
+     "ACT-262171",
+     "ACT-260094",
+     "ACT-262261",
+     "ACT-262312"
+    ]
+   }
+  ],
+  "why": [
+   {
+    "text": "Four large cash transactions totaling $48,906.43 in just over three months are a lot of cash for a retail customer with one account.",
+    "citations": [
+     "CASE-0750",
+     "KYC-00903649"
+    ]
+   },
+   {
+    "text": "Using three different branches may indicate an effort to avoid drawing attention at any one location.",
+    "citations": [
+     "CASE-0750"
+    ]
+   },
+   {
+    "text": "Two transactions three days apart in July, of $7,155.84 and $3,394.82, are consistent with cash being split across visits.",
+    "citations": [
+     "ACT-262312",
+     "ACT-260094"
+    ]
+   }
+  ],
+  "open_questions": [
+   "Were the cash transactions deposits or withdrawals?",
+   "What was the source of the cash, and does the customer's occupation explain it?",
+   "Did anyone else conduct the transactions on the customer's behalf?"
+  ]
+ },
+ "error": null
+}

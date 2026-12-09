@@ -1,0 +1,143 @@
+{
+ "case_id": "CASE-0497",
+ "prompt_version": "v1",
+ "model_requested": "claude-opus-5-5",
+ "model_served": "claude-opus-5-5",
+ "fallback_used": false,
+ "effort": null,
+ "generated_with": "claude-code-session",
+ "generated_at": "2026-12-09T13:44:09Z",
+ "stop_reason": null,
+ "usage": null,
+ "estimated_cost_usd": null,
+ "narrative": {
+  "who": [
+   {
+    "text": "Victor L Flores, born May 17, 1963, is a retail customer with a ZIP code of 33101 and a Low risk rating.",
+    "citations": [
+     "KYC-00246905"
+    ]
+   },
+   {
+    "text": "He holds two accounts: account ending 3823 and account ending 7869.",
+    "citations": [
+     "KYC-00246905"
+    ]
+   }
+  ],
+  "what": [
+   {
+    "text": "Six alerts were raised on the customer by the bank's transaction monitoring system and a legacy rules engine.",
+    "citations": [
+     "CASE-0497"
+    ]
+   },
+   {
+    "text": "The transaction monitoring system flagged two large cash transactions, of $14,947.99 and $3,559.62, along with a dormant account reactivation transaction of $5,790.83 and a rapid movement of funds of $6,783.63.",
+    "citations": [
+     "ACT-262653",
+     "ACT-260854",
+     "ACT-262633",
+     "ACT-261669"
+    ]
+   },
+   {
+    "text": "It also flagged a transaction of $3,086.80 involving a high risk jurisdiction.",
+    "citations": [
+     "ACT-261499"
+    ]
+   },
+   {
+    "text": "A legacy rule flagged $7,215.00 in funnel account deposits over its lookback window.",
+    "citations": [
+     "LEG-00106"
+    ]
+   }
+  ],
+  "when": [
+   {
+    "text": "The alerts span March 8, 2026 to June 27, 2026, a little under four months.",
+    "citations": [
+     "CASE-0497"
+    ]
+   },
+   {
+    "text": "The first large cash transaction was flagged on March 8, 2026, followed by the dormant account alert on March 25, 2026, the rapid movement alert on April 6, 2026 and the second large cash transaction on April 12, 2026.",
+    "citations": [
+     "ACT-262653",
+     "ACT-262633",
+     "ACT-261669",
+     "ACT-260854"
+    ]
+   },
+   {
+    "text": "The funnel account alert followed on June 8, 2026 and the high risk jurisdiction alert on June 27, 2026.",
+    "citations": [
+     "LEG-00106",
+     "ACT-261499"
+    ]
+   }
+  ],
+  "where": [
+   {
+    "text": "Both large cash transactions took place at branch ORL01.",
+    "citations": [
+     "ACT-262653",
+     "ACT-260854"
+    ]
+   },
+   {
+    "text": "The dormant account transaction was at branch NYC03, and the rapid movement and high risk jurisdiction transactions were at branch MIA02.",
+    "citations": [
+     "ACT-262633",
+     "ACT-261669",
+     "ACT-261499"
+    ]
+   },
+   {
+    "text": "The packet does not record a branch for the funnel account alert.",
+    "citations": [
+     "LEG-00106"
+    ]
+   }
+  ],
+  "why": [
+   {
+    "text": "Large cash transactions of $14,947.99 and $3,559.62 at the same branch about five weeks apart are unusual for a retail customer rated Low risk.",
+    "citations": [
+     "ACT-262653",
+     "ACT-260854",
+     "KYC-00246905"
+    ]
+   },
+   {
+    "text": "A dormant account becoming active again and a rapid movement of $6,783.63 within weeks of the first cash transaction may indicate funds being placed in cash and then moved on.",
+    "citations": [
+     "ACT-262633",
+     "ACT-261669",
+     "ACT-262653"
+    ]
+   },
+   {
+    "text": "Funnel account deposits of $7,215.00 and a transaction involving a high risk jurisdiction later in the period are consistent with funds being collected and sent to a higher risk destination.",
+    "citations": [
+     "LEG-00106",
+     "ACT-261499"
+    ]
+   },
+   {
+    "text": "Activity across three branches in under four months adds to the concern.",
+    "citations": [
+     "CASE-0497"
+    ]
+   }
+  ],
+  "open_questions": [
+   "What was the source or purpose of the cash, and were the cash transactions deposits or withdrawals?",
+   "Who made the funnel account deposits?",
+   "Which jurisdiction was involved in the June transaction, and who was the counterparty?",
+   "Why did the dormant account become active again, and who initiated it?"
+  ]
+ },
+ "error": null
+}

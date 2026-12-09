@@ -1,0 +1,124 @@
+{
+ "case_id": "CASE-0197",
+ "prompt_version": "v1",
+ "model_requested": "claude-opus-5-5",
+ "model_served": "claude-opus-5-5",
+ "fallback_used": false,
+ "effort": null,
+ "generated_with": "claude-code-session",
+ "generated_at": "2026-12-09T13:44:09Z",
+ "stop_reason": null,
+ "usage": null,
+ "estimated_cost_usd": null,
+ "narrative": {
+  "who": [
+   {
+    "text": "Joseph W Sanchez, born October 5, 1970, is a small business customer with a ZIP code of 10001 and a Medium risk rating.",
+    "citations": [
+     "KYC-00392287"
+    ]
+   },
+   {
+    "text": "He holds three accounts at the bank: account ending 4582, account ending 9347 and account ending 4171.",
+    "citations": [
+     "KYC-00392287"
+    ]
+   }
+  ],
+  "what": [
+   {
+    "text": "Four alerts were raised on the customer by the bank's transaction monitoring system, a legacy rules engine and a referral from the bank's fraud team.",
+    "citations": [
+     "CASE-0197"
+    ]
+   },
+   {
+    "text": "The transaction monitoring system flagged a rapid movement of funds transaction of $5,253.03 and a $6,396.72 transaction on a dormant account that had become active again.",
+    "citations": [
+     "ACT-262706",
+     "ACT-260027"
+    ]
+   },
+   {
+    "text": "The fraud team referred the customer for suspected account takeover, with an estimated exposure of about $7,900 that was reported only to the nearest $100.",
+    "citations": [
+     "FR-4631"
+    ]
+   },
+   {
+    "text": "A legacy rule flagged $10,106.00 in activity matching a check kiting pattern over its lookback window.",
+    "citations": [
+     "LEG-00212"
+    ]
+   }
+  ],
+  "when": [
+   {
+    "text": "The alerts span March 13, 2026 to September 25, 2026.",
+    "citations": [
+     "CASE-0197"
+    ]
+   },
+   {
+    "text": "The rapid movement alert came first on March 13, 2026, followed by the dormant account alert on April 26, 2026.",
+    "citations": [
+     "ACT-262706",
+     "ACT-260027"
+    ]
+   },
+   {
+    "text": "The fraud team referral was made on June 9, 2026, and the check kiting alert was raised on September 25, 2026.",
+    "citations": [
+     "FR-4631",
+     "LEG-00212"
+    ]
+   }
+  ],
+  "where": [
+   {
+    "text": "The rapid movement transaction was processed at branch NYC03 and the dormant account transaction at branch ORL01.",
+    "citations": [
+     "ACT-262706",
+     "ACT-260027"
+    ]
+   },
+   {
+    "text": "The packet does not record a branch or account for the fraud team referral or the check kiting alert.",
+    "citations": [
+     "FR-4631",
+     "LEG-00212"
+    ]
+   }
+  ],
+  "why": [
+   {
+    "text": "A dormant account that suddenly moved $6,396.72, a rapid movement of $5,253.03 and a referral for suspected account takeover may indicate that someone other than the customer gained control of the accounts.",
+    "citations": [
+     "ACT-260027",
+     "ACT-262706",
+     "FR-4631"
+    ]
+   },
+   {
+    "text": "The check kiting pattern flagged at $10,106.00 is consistent with using the float between accounts to draw on funds that were not yet collected, and the customer holds three accounts.",
+    "citations": [
+     "LEG-00212",
+     "KYC-00392287"
+    ]
+   },
+   {
+    "text": "The four alerts together total $29,655.75, though that total mixes transaction amounts, a rule total and an exposure estimate.",
+    "citations": [
+     "CASE-0197"
+    ]
+   }
+  ],
+  "open_questions": [
+   "Did the customer authorize the activity after the dormant account became active again, or was the account taken over?",
+   "Which accounts and counterparties were involved in the check kiting pattern?",
+   "Where did the funds in the rapid movement transaction go?",
+   "What did the fraud team find in its account takeover review?"
+  ]
+ },
+ "error": null
+}

@@ -1,0 +1,110 @@
+{
+ "case_id": "CASE-0715",
+ "prompt_version": "v1",
+ "model_requested": "claude-opus-5-5",
+ "model_served": "claude-opus-5-5",
+ "fallback_used": false,
+ "effort": null,
+ "generated_with": "claude-code-session",
+ "generated_at": "2026-12-09T13:44:09Z",
+ "stop_reason": null,
+ "usage": null,
+ "estimated_cost_usd": null,
+ "narrative": {
+  "who": [
+   {
+    "text": "Mark S Williams, born November 5, 2001, is a retail customer with a ZIP code of 33139 and a Low risk rating.",
+    "citations": [
+     "KYC-00907903"
+    ]
+   },
+   {
+    "text": "He holds one account at the bank, account ending 0516.",
+    "citations": [
+     "KYC-00907903"
+    ]
+   }
+  ],
+  "what": [
+   {
+    "text": "The bank's transaction monitoring system flagged a dormant account reactivation transaction of $12,701.02 and a large cash transaction of $17,582.34.",
+    "citations": [
+     "ACT-262926",
+     "ACT-260282"
+    ]
+   },
+   {
+    "text": "A legacy rules engine flagged $9,055.00 in wires to a high risk jurisdiction over its lookback window.",
+    "citations": [
+     "LEG-00724"
+    ]
+   },
+   {
+    "text": "The three alerts total $39,338.36, combining two transaction amounts and one rule total.",
+    "citations": [
+     "CASE-0715"
+    ]
+   }
+  ],
+  "when": [
+   {
+    "text": "The dormant account alert was raised on April 3, 2026.",
+    "citations": [
+     "ACT-262926"
+    ]
+   },
+   {
+    "text": "The high risk jurisdiction wire alert followed on September 8, 2026, and the large cash alert on October 20, 2026.",
+    "citations": [
+     "LEG-00724",
+     "ACT-260282"
+    ]
+   }
+  ],
+  "where": [
+   {
+    "text": "The dormant account transaction took place at branch MIA02 and the large cash transaction at branch ORL01.",
+    "citations": [
+     "ACT-262926",
+     "ACT-260282"
+    ]
+   },
+   {
+    "text": "The packet does not record a branch for the wire alert.",
+    "citations": [
+     "LEG-00724"
+    ]
+   }
+  ],
+  "why": [
+   {
+    "text": "A $12,701.02 transaction on an account that had been dormant is large for a retail customer rated Low risk.",
+    "citations": [
+     "ACT-262926",
+     "KYC-00907903"
+    ]
+   },
+   {
+    "text": "Wires of $9,055.00 to a high risk jurisdiction, followed six weeks later by a large cash transaction of $17,582.34, may indicate funds moving between cash and a higher risk destination.",
+    "citations": [
+     "LEG-00724",
+     "ACT-260282"
+    ]
+   },
+   {
+    "text": "The activity, at two branches over about six and a half months, is out of line with the customer's profile and worth reporting.",
+    "citations": [
+     "CASE-0715",
+     "KYC-00907903"
+    ]
+   }
+  ],
+  "open_questions": [
+   "What was the source of the funds when the dormant account became active again?",
+   "Which jurisdiction received the wires, and who were the beneficiaries?",
+   "Was the large cash transaction a deposit or a withdrawal, and what was it for?",
+   "What is the customer's occupation and expected income?"
+  ]
+ },
+ "error": null
+}

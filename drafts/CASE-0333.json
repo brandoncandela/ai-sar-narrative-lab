@@ -1,0 +1,168 @@
+{
+ "case_id": "CASE-0333",
+ "prompt_version": "v1",
+ "model_requested": "claude-opus-5-5",
+ "model_served": "claude-opus-5-5",
+ "fallback_used": false,
+ "effort": null,
+ "generated_with": "claude-code-session",
+ "generated_at": "2026-12-09T13:44:09Z",
+ "stop_reason": null,
+ "usage": null,
+ "estimated_cost_usd": null,
+ "narrative": {
+  "who": [
+   {
+    "text": "Laura W Ramirez, born May 24, 1983, is a private banking customer with a ZIP code of 33139 and a Low risk rating.",
+    "citations": [
+     "KYC-00522828"
+    ]
+   },
+   {
+    "text": "She holds three accounts: account ending 8478, account ending 9397 and account ending 9230.",
+    "citations": [
+     "KYC-00522828"
+    ]
+   }
+  ],
+  "what": [
+   {
+    "text": "Nine alerts were raised on the customer across eight typologies, from the bank's transaction monitoring system, a legacy rules engine and a referral from the bank's fraud team.",
+    "citations": [
+     "CASE-0333"
+    ]
+   },
+   {
+    "text": "The largest was a transaction of $154,831.82 involving a high risk jurisdiction, flagged by the transaction monitoring system.",
+    "citations": [
+     "ACT-261701",
+     "CASE-0333"
+    ]
+   },
+   {
+    "text": "The transaction monitoring system also flagged a rapid movement of $19,915.94, a large cash transaction of $10,634.35, a cash transaction of $8,855.93 flagged for structuring, and dormant account reactivation transactions of $1,860.51 and $5,414.96.",
+    "citations": [
+     "ACT-262614",
+     "ACT-262422",
+     "ACT-260102",
+     "ACT-260561",
+     "ACT-263181"
+    ]
+   },
+   {
+    "text": "A legacy rules engine flagged $9,624.00 in round dollar wires and $3,486.00 in funnel account deposits over its lookback windows, and the fraud team referred the customer for suspected mule activity with an estimated exposure of about $1,500.",
+    "citations": [
+     "LEG-01664",
+     "LEG-01158",
+     "FR-4673"
+    ]
+   }
+  ],
+  "when": [
+   {
+    "text": "The alerts span March 21, 2026 to October 22, 2026.",
+    "citations": [
+     "CASE-0333"
+    ]
+   },
+   {
+    "text": "The rapid movement alert on March 21, 2026 was followed by a dormant account alert on April 26, 2026, a structuring alert on June 4, 2026 and a large cash alert on June 15, 2026.",
+    "citations": [
+     "ACT-262614",
+     "ACT-260561",
+     "ACT-260102",
+     "ACT-262422"
+    ]
+   },
+   {
+    "text": "Round dollar wires were flagged on August 10, 2026, the high risk jurisdiction transaction on August 12, 2026, a second dormant account transaction on September 6, 2026 and the fraud team referral on September 9, 2026.",
+    "citations": [
+     "LEG-01664",
+     "ACT-261701",
+     "ACT-263181",
+     "FR-4673"
+    ]
+   },
+   {
+    "text": "The last alert, for funnel account deposits, was raised on October 22, 2026.",
+    "citations": [
+     "LEG-01158"
+    ]
+   }
+  ],
+  "where": [
+   {
+    "text": "The high risk jurisdiction transaction and the first dormant account transaction were at branch ORL01, and the rapid movement and large cash transactions were at branch MIA02.",
+    "citations": [
+     "ACT-261701",
+     "ACT-260561",
+     "ACT-262614",
+     "ACT-262422"
+    ]
+   },
+   {
+    "text": "The structuring alert was at branch NYC03 and the second dormant account transaction at branch MIA01.",
+    "citations": [
+     "ACT-260102",
+     "ACT-263181"
+    ]
+   },
+   {
+    "text": "The fraud team's referral concerned account ending 8478, and the packet does not record a branch for the two legacy rules engine alerts.",
+    "citations": [
+     "FR-4673",
+     "LEG-01664",
+     "LEG-01158"
+    ]
+   }
+  ],
+  "why": [
+   {
+    "text": "A transaction of $154,831.82 involving a high risk jurisdiction is far larger than any other alert in the case and is unusual for a customer rated Low risk.",
+    "citations": [
+     "ACT-261701",
+     "CASE-0333",
+     "KYC-00522828"
+    ]
+   },
+   {
+    "text": "A cash transaction of $8,855.93 flagged for structuring and a large cash transaction of $10,634.35 eleven days later are consistent with cash being broken up or timed to manage reporting.",
+    "citations": [
+     "ACT-260102",
+     "ACT-262422"
+    ]
+   },
+   {
+    "text": "Two dormant account reactivation alerts, together with a fraud team referral for suspected mule activity on account ending 8478, may indicate that the accounts are being used to move funds for others.",
+    "citations": [
+     "ACT-260561",
+     "ACT-263181",
+     "FR-4673"
+    ]
+   },
+   {
+    "text": "Rapid movement of $19,915.94, round dollar wires of $9,624.00 and funnel account deposits of $3,486.00 are consistent with funds being collected and passed on quickly.",
+    "citations": [
+     "ACT-262614",
+     "LEG-01664",
+     "LEG-01158"
+    ]
+   },
+   {
+    "text": "Nine alerts from three monitoring sources across four branches in seven months is well outside what the bank would expect for a Low risk private banking customer.",
+    "citations": [
+     "CASE-0333",
+     "KYC-00522828"
+    ]
+   }
+  ],
+  "open_questions": [
+   "What were the destination, beneficiary and purpose of the large transaction involving a high risk jurisdiction?",
+   "What was the source or use of the cash in the June cash transactions?",
+   "Who sent the funnel account deposits?",
+   "What did the fraud team's mule activity review find on account ending 8478?",
+   "Why did the dormant accounts become active again, and who initiated that activity?"
+  ]
+ },
+ "error": null
+}

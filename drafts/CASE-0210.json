@@ -1,0 +1,110 @@
+{
+ "case_id": "CASE-0210",
+ "prompt_version": "v1",
+ "model_requested": "claude-opus-5-5",
+ "model_served": "claude-opus-5-5",
+ "fallback_used": false,
+ "effort": null,
+ "generated_with": "claude-code-session",
+ "generated_at": "2026-12-09T13:44:09Z",
+ "stop_reason": null,
+ "usage": null,
+ "estimated_cost_usd": null,
+ "narrative": {
+  "who": [
+   {
+    "text": "Lucia F Taylor, born January 20, 1958, is a money services business customer with a ZIP code of 11201 and a High risk rating.",
+    "citations": [
+     "KYC-00439625"
+    ]
+   },
+   {
+    "text": "She holds two accounts: account ending 8230 and account ending 8927.",
+    "citations": [
+     "KYC-00439625"
+    ]
+   }
+  ],
+  "what": [
+   {
+    "text": "Three alerts were raised by the bank's transaction monitoring system and a legacy rules engine.",
+    "citations": [
+     "CASE-0210"
+    ]
+   },
+   {
+    "text": "The transaction monitoring system flagged a large cash transaction of $1,053.06 and a high velocity peer to peer payment of $1,522.36.",
+    "citations": [
+     "ACT-260084",
+     "ACT-261813"
+    ]
+   },
+   {
+    "text": "A legacy rule flagged $12,595.00 in round dollar wires over its lookback window.",
+    "citations": [
+     "LEG-01194"
+    ]
+   }
+  ],
+  "when": [
+   {
+    "text": "The large cash transaction was flagged on March 10, 2026.",
+    "citations": [
+     "ACT-260084"
+    ]
+   },
+   {
+    "text": "The peer to peer payment alert followed on May 29, 2026, and the round dollar wire alert on September 3, 2026.",
+    "citations": [
+     "ACT-261813",
+     "LEG-01194"
+    ]
+   }
+  ],
+  "where": [
+   {
+    "text": "The large cash transaction took place at branch NYC03 and the peer to peer payment was tied to branch MIA01.",
+    "citations": [
+     "ACT-260084",
+     "ACT-261813"
+    ]
+   },
+   {
+    "text": "The packet does not record a branch for the round dollar wire alert.",
+    "citations": [
+     "LEG-01194"
+    ]
+   }
+  ],
+  "why": [
+   {
+    "text": "Round dollar wires totaling $12,595.00 over the rule's lookback window are consistent with transfers that do not reflect ordinary commercial payments.",
+    "citations": [
+     "LEG-01194"
+    ]
+   },
+   {
+    "text": "For a money services business rated High risk, cash and peer to peer activity at two different branches alongside round dollar wires may indicate funds being moved for others outside the business's expected pattern.",
+    "citations": [
+     "KYC-00439625",
+     "ACT-260084",
+     "ACT-261813",
+     "LEG-01194"
+    ]
+   },
+   {
+    "text": "The three alerts together total $15,170.42, a figure that mixes transaction amounts and a rule total.",
+    "citations": [
+     "CASE-0210"
+    ]
+   }
+  ],
+  "open_questions": [
+   "Is the customer registered as a money services business, and does this activity fit the services it offers?",
+   "Who received the round dollar wires, and where were they sent?",
+   "Who were the counterparties to the peer to peer payments?",
+   "What was the source or purpose of the cash?"
+  ]
+ },
+ "error": null
+}

@@ -1,0 +1,120 @@
+{
+ "case_id": "CASE-0431",
+ "prompt_version": "v1",
+ "model_requested": "claude-opus-5-5",
+ "model_served": "claude-opus-5-5",
+ "fallback_used": false,
+ "effort": null,
+ "generated_with": "claude-code-session",
+ "generated_at": "2026-12-09T13:44:09Z",
+ "stop_reason": null,
+ "usage": null,
+ "estimated_cost_usd": null,
+ "narrative": {
+  "who": [
+   {
+    "text": "Steven A Ortiz, born July 19, 1962, is a retail customer with a ZIP code of 11201 and a Medium risk rating.",
+    "citations": [
+     "KYC-00638899"
+    ]
+   },
+   {
+    "text": "He holds three accounts: account ending 4948, account ending 0131 and account ending 3179.",
+    "citations": [
+     "KYC-00638899"
+    ]
+   }
+  ],
+  "what": [
+   {
+    "text": "A legacy rules engine flagged $11,981.00 matching a check kiting pattern and $5,899.00 in round dollar wires, each over the rule's lookback window.",
+    "citations": [
+     "LEG-00583",
+     "LEG-00854"
+    ]
+   },
+   {
+    "text": "The bank's transaction monitoring system flagged two dormant account reactivation transactions, of $2,200.89 and $9,768.73.",
+    "citations": [
+     "ACT-261139",
+     "ACT-260617"
+    ]
+   },
+   {
+    "text": "The four alerts total $29,849.62, which mixes rule totals and transaction amounts.",
+    "citations": [
+     "CASE-0431"
+    ]
+   }
+  ],
+  "when": [
+   {
+    "text": "All four alerts were raised in under four weeks, from May 2, 2026 to May 27, 2026.",
+    "citations": [
+     "CASE-0431"
+    ]
+   },
+   {
+    "text": "The check kiting alert came first on May 2, 2026, followed by dormant account alerts on May 15, 2026 and May 25, 2026.",
+    "citations": [
+     "LEG-00583",
+     "ACT-261139",
+     "ACT-260617"
+    ]
+   },
+   {
+    "text": "The round dollar wire alert followed on May 27, 2026, two days after the second dormant account transaction.",
+    "citations": [
+     "LEG-00854",
+     "ACT-260617"
+    ]
+   }
+  ],
+  "where": [
+   {
+    "text": "Both dormant account transactions took place at branch ORL01.",
+    "citations": [
+     "ACT-261139",
+     "ACT-260617"
+    ]
+   },
+   {
+    "text": "The packet does not record a branch for the check kiting or round dollar wire alerts.",
+    "citations": [
+     "LEG-00583",
+     "LEG-00854"
+    ]
+   }
+  ],
+  "why": [
+   {
+    "text": "A check kiting pattern of $11,981.00 for a retail customer with three accounts may indicate the customer was drawing on uncollected funds by moving checks between accounts.",
+    "citations": [
+     "LEG-00583",
+     "KYC-00638899"
+    ]
+   },
+   {
+    "text": "Within weeks, dormant account reactivation transactions of $2,200.89 and $9,768.73 were followed by round dollar wires of $5,899.00, which is consistent with funds being built up and then moved out.",
+    "citations": [
+     "ACT-261139",
+     "ACT-260617",
+     "LEG-00854"
+    ]
+   },
+   {
+    "text": "The speed of the sequence, all within May 2026, is unusual for a retail customer and worth reporting.",
+    "citations": [
+     "CASE-0431",
+     "KYC-00638899"
+    ]
+   }
+  ],
+  "open_questions": [
+   "Which accounts, at this bank or others, were used in the check kiting pattern, and did any checks come back unpaid?",
+   "Who reactivated the dormant accounts, and why?",
+   "Who received the round dollar wires, and where were they sent?"
+  ]
+ },
+ "error": null
+}

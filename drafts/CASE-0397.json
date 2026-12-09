@@ -1,0 +1,110 @@
+{
+ "case_id": "CASE-0397",
+ "prompt_version": "v1",
+ "model_requested": "claude-opus-5-5",
+ "model_served": "claude-opus-5-5",
+ "fallback_used": false,
+ "effort": null,
+ "generated_with": "claude-code-session",
+ "generated_at": "2026-12-09T13:44:09Z",
+ "stop_reason": null,
+ "usage": null,
+ "estimated_cost_usd": null,
+ "narrative": {
+  "who": [
+   {
+    "text": "Andrew K Diaz, born May 5, 1962, is a small business customer with a ZIP code of 33156 and a Medium risk rating.",
+    "citations": [
+     "KYC-00341445"
+    ]
+   },
+   {
+    "text": "He holds one account at the bank, account ending 4788.",
+    "citations": [
+     "KYC-00341445"
+    ]
+   }
+  ],
+  "what": [
+   {
+    "text": "A legacy rules engine flagged $3,311.00 in wires to a high risk jurisdiction and $2,467.00 in round dollar wires, each over the rule's lookback window.",
+    "citations": [
+     "LEG-01722",
+     "LEG-00989"
+    ]
+   },
+   {
+    "text": "The bank's transaction monitoring system later flagged a large cash transaction of $16,485.32.",
+    "citations": [
+     "ACT-261095"
+    ]
+   },
+   {
+    "text": "The three alerts total $22,263.32, combining two rule totals and one transaction amount.",
+    "citations": [
+     "CASE-0397"
+    ]
+   }
+  ],
+  "when": [
+   {
+    "text": "The high risk jurisdiction wire alert was raised on March 17, 2026, and the round dollar wire alert on May 25, 2026.",
+    "citations": [
+     "LEG-01722",
+     "LEG-00989"
+    ]
+   },
+   {
+    "text": "The large cash transaction was flagged on October 2, 2026, about six and a half months after the first alert.",
+    "citations": [
+     "ACT-261095",
+     "CASE-0397"
+    ]
+   }
+  ],
+  "where": [
+   {
+    "text": "The large cash transaction took place at branch MIA01.",
+    "citations": [
+     "ACT-261095"
+    ]
+   },
+   {
+    "text": "The packet does not record a branch for the two wire alerts from the legacy rules engine.",
+    "citations": [
+     "LEG-01722",
+     "LEG-00989"
+    ]
+   }
+  ],
+  "why": [
+   {
+    "text": "Wires to a high risk jurisdiction and round dollar wires from a single small business account may indicate transfers that are not tied to ordinary business payments.",
+    "citations": [
+     "LEG-01722",
+     "LEG-00989",
+     "KYC-00341445"
+    ]
+   },
+   {
+    "text": "A large cash transaction of $16,485.32 later in the year adds cash to a pattern that began with wire activity.",
+    "citations": [
+     "ACT-261095"
+    ]
+   },
+   {
+    "text": "Together the alerts are consistent with funds moving through the account by both wire and cash, which is worth reporting for a customer rated Medium risk.",
+    "citations": [
+     "CASE-0397",
+     "KYC-00341445"
+    ]
+   }
+  ],
+  "open_questions": [
+   "Which jurisdiction received the wires, and who were the beneficiaries?",
+   "Was the large cash transaction a deposit or a withdrawal, and what was the source or purpose of the cash?",
+   "What does the customer's business do, and does it normally use wires and cash at this level?"
+  ]
+ },
+ "error": null
+}

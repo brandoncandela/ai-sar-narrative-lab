@@ -1,0 +1,111 @@
+{
+ "case_id": "CASE-0747",
+ "prompt_version": "v1",
+ "model_requested": "claude-opus-5-5",
+ "model_served": "claude-opus-5-5",
+ "fallback_used": false,
+ "effort": null,
+ "generated_with": "claude-code-session",
+ "generated_at": "2026-12-09T13:44:09Z",
+ "stop_reason": null,
+ "usage": null,
+ "estimated_cost_usd": null,
+ "narrative": {
+  "who": [
+   {
+    "text": "Patricia J Miller, born November 3, 1959, is a small business customer with a ZIP code of 10016 and a Low risk rating.",
+    "citations": [
+     "KYC-00681423"
+    ]
+   },
+   {
+    "text": "She holds two accounts: account ending 8364 and account ending 3988.",
+    "citations": [
+     "KYC-00681423"
+    ]
+   }
+  ],
+  "what": [
+   {
+    "text": "The bank's transaction monitoring system flagged a rapid movement of funds of $8,859.53 and a dormant account reactivation transaction of $31,243.86.",
+    "citations": [
+     "ACT-260611",
+     "ACT-263230"
+    ]
+   },
+   {
+    "text": "A legacy rules engine flagged $21,061.00 matching a check kiting pattern over its lookback window.",
+    "citations": [
+     "LEG-00815"
+    ]
+   },
+   {
+    "text": "The three alerts total $61,164.39, which mixes transaction amounts and a rule total.",
+    "citations": [
+     "CASE-0747"
+    ]
+   }
+  ],
+  "when": [
+   {
+    "text": "All three alerts were raised in under two months, from March 31, 2026 to May 20, 2026.",
+    "citations": [
+     "CASE-0747"
+    ]
+   },
+   {
+    "text": "The rapid movement alert came first on March 31, 2026, the check kiting alert on May 16, 2026, and the dormant account alert four days later on May 20, 2026.",
+    "citations": [
+     "ACT-260611",
+     "LEG-00815",
+     "ACT-263230"
+    ]
+   }
+  ],
+  "where": [
+   {
+    "text": "The rapid movement transaction took place at branch NYC03 and the dormant account transaction at branch ORL01.",
+    "citations": [
+     "ACT-260611",
+     "ACT-263230"
+    ]
+   },
+   {
+    "text": "The packet does not record a branch for the check kiting alert.",
+    "citations": [
+     "LEG-00815"
+    ]
+   }
+  ],
+  "why": [
+   {
+    "text": "A dormant account becoming active again with a $31,243.86 transaction is large for a small business rated Low risk.",
+    "citations": [
+     "ACT-263230",
+     "KYC-00681423"
+    ]
+   },
+   {
+    "text": "That transaction came four days after a check kiting pattern of $21,061.00, which is consistent with drawing on uncollected funds and then moving them through a reactivated account.",
+    "citations": [
+     "ACT-263230",
+     "LEG-00815"
+    ]
+   },
+   {
+    "text": "Together with a rapid movement of $8,859.53 earlier in the period, the alerts may indicate funds being moved quickly between accounts rather than used in the business.",
+    "citations": [
+     "ACT-260611",
+     "CASE-0747"
+    ]
+   }
+  ],
+  "open_questions": [
+   "Which accounts were involved in the check kiting pattern, and did any checks come back unpaid?",
+   "Which of the customer's accounts had been dormant, and who initiated the transaction that made it active again?",
+   "Where did the funds in the rapid movement transaction go?",
+   "What does the customer's business do?"
+  ]
+ },
+ "error": null
+}

@@ -1,0 +1,118 @@
+{
+ "case_id": "CASE-0709",
+ "prompt_version": "v1",
+ "model_requested": "claude-opus-5-5",
+ "model_served": "claude-opus-5-5",
+ "fallback_used": false,
+ "effort": null,
+ "generated_with": "claude-code-session",
+ "generated_at": "2026-12-09T13:44:09Z",
+ "stop_reason": null,
+ "usage": null,
+ "estimated_cost_usd": null,
+ "narrative": {
+  "who": [
+   {
+    "text": "Eric L Miller, born July 27, 1957, is a retail customer with a ZIP code of 33101 and a Low risk rating.",
+    "citations": [
+     "KYC-00736828"
+    ]
+   },
+   {
+    "text": "He holds two accounts: account ending 7184 and account ending 3399.",
+    "citations": [
+     "KYC-00736828"
+    ]
+   }
+  ],
+  "what": [
+   {
+    "text": "A legacy rules engine flagged round dollar wires twice, $5,993.00 and $4,681.00 over its lookback windows, for a combined $10,674.00.",
+    "citations": [
+     "LEG-00877",
+     "LEG-01201"
+    ]
+   },
+   {
+    "text": "The same engine flagged $15,469.00 matching a check kiting pattern.",
+    "citations": [
+     "LEG-00304"
+    ]
+   },
+   {
+    "text": "The bank's transaction monitoring system flagged a rapid movement of funds of $2,636.00.",
+    "citations": [
+     "ACT-260703"
+    ]
+   }
+  ],
+  "when": [
+   {
+    "text": "The alerts span March 17, 2026 to September 27, 2026.",
+    "citations": [
+     "CASE-0709"
+    ]
+   },
+   {
+    "text": "The first round dollar wire alert was raised on March 17, 2026 and the check kiting alert on June 19, 2026.",
+    "citations": [
+     "LEG-00877",
+     "LEG-00304"
+    ]
+   },
+   {
+    "text": "The second round dollar wire alert followed on September 1, 2026, and the rapid movement alert on September 27, 2026.",
+    "citations": [
+     "LEG-01201",
+     "ACT-260703"
+    ]
+   }
+  ],
+  "where": [
+   {
+    "text": "The rapid movement transaction took place at branch NYC03.",
+    "citations": [
+     "ACT-260703"
+    ]
+   },
+   {
+    "text": "The packet does not record a branch for the three legacy rules engine alerts.",
+    "citations": [
+     "LEG-00877",
+     "LEG-00304",
+     "LEG-01201"
+    ]
+   }
+  ],
+  "why": [
+   {
+    "text": "Repeated round dollar wires totaling $10,674.00 are unusual for a retail customer rated Low risk and may indicate transfers that are not ordinary personal payments.",
+    "citations": [
+     "LEG-00877",
+     "LEG-01201",
+     "KYC-00736828"
+    ]
+   },
+   {
+    "text": "A check kiting pattern of $15,469.00, the largest alert in the case, is consistent with drawing on uncollected funds between the customer's two accounts or accounts elsewhere.",
+    "citations": [
+     "LEG-00304",
+     "CASE-0709",
+     "KYC-00736828"
+    ]
+   },
+   {
+    "text": "A rapid movement of $2,636.00 near the end of the period suggests funds continued to pass through the accounts quickly.",
+    "citations": [
+     "ACT-260703"
+    ]
+   }
+  ],
+  "open_questions": [
+   "Who received the round dollar wires, and where were they sent?",
+   "Which accounts and banks were involved in the check kiting pattern?",
+   "What was the source of the funds being wired out?"
+  ]
+ },
+ "error": null
+}

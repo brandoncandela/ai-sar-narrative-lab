@@ -1,0 +1,119 @@
+{
+ "case_id": "CASE-0638",
+ "prompt_version": "v1",
+ "model_requested": "claude-opus-5-5",
+ "model_served": "claude-opus-5-5",
+ "fallback_used": false,
+ "effort": null,
+ "generated_with": "claude-code-session",
+ "generated_at": "2026-12-09T13:44:09Z",
+ "stop_reason": null,
+ "usage": null,
+ "estimated_cost_usd": null,
+ "narrative": {
+  "who": [
+   {
+    "text": "Elena M Wilson, born September 20, 1996, is a retail customer with a ZIP code of 11201 and a Low risk rating.",
+    "citations": [
+     "KYC-00458642"
+    ]
+   },
+   {
+    "text": "She holds three accounts: account ending 8139, account ending 5622 and account ending 7174.",
+    "citations": [
+     "KYC-00458642"
+    ]
+   }
+  ],
+  "what": [
+   {
+    "text": "A legacy rules engine flagged $20,858.00 in funnel account deposits and $25,540.00 in round dollar wires, each over the rule's lookback window.",
+    "citations": [
+     "LEG-00751",
+     "LEG-00411"
+    ]
+   },
+   {
+    "text": "The bank's transaction monitoring system flagged a transaction of $11,427.93 involving a high risk jurisdiction and a large cash transaction of $3,492.21.",
+    "citations": [
+     "ACT-260301",
+     "ACT-262496"
+    ]
+   },
+   {
+    "text": "The four alerts total $61,318.14, which mixes rule totals and transaction amounts.",
+    "citations": [
+     "CASE-0638"
+    ]
+   }
+  ],
+  "when": [
+   {
+    "text": "The alerts span March 27, 2026 to September 13, 2026.",
+    "citations": [
+     "CASE-0638"
+    ]
+   },
+   {
+    "text": "The funnel account alert came first on March 27, 2026, followed by the high risk jurisdiction transaction on May 27, 2026.",
+    "citations": [
+     "LEG-00751",
+     "ACT-260301"
+    ]
+   },
+   {
+    "text": "The large cash transaction was flagged on August 1, 2026 and the round dollar wires on September 13, 2026.",
+    "citations": [
+     "ACT-262496",
+     "LEG-00411"
+    ]
+   }
+  ],
+  "where": [
+   {
+    "text": "The high risk jurisdiction and large cash transactions both took place at branch MIA01.",
+    "citations": [
+     "ACT-260301",
+     "ACT-262496"
+    ]
+   },
+   {
+    "text": "The packet does not record a branch for the funnel account or round dollar wire alerts.",
+    "citations": [
+     "LEG-00751",
+     "LEG-00411"
+    ]
+   }
+  ],
+  "why": [
+   {
+    "text": "Funnel account deposits of $20,858.00 for a retail customer rated Low risk may indicate that the accounts collect funds from other people.",
+    "citations": [
+     "LEG-00751",
+     "KYC-00458642"
+    ]
+   },
+   {
+    "text": "A transaction of $11,427.93 involving a high risk jurisdiction and round dollar wires of $25,540.00 are consistent with collected funds being sent onward.",
+    "citations": [
+     "ACT-260301",
+     "LEG-00411"
+    ]
+   },
+   {
+    "text": "The amounts are large for a retail customer, and funnel deposits followed by wire and cash activity over about six months is worth reporting.",
+    "citations": [
+     "KYC-00458642",
+     "CASE-0638"
+    ]
+   }
+  ],
+  "open_questions": [
+   "Who made the funnel account deposits?",
+   "Which jurisdiction was involved in the May transaction, and who was the counterparty?",
+   "Who received the round dollar wires?",
+   "What is the customer's occupation and expected income?"
+  ]
+ },
+ "error": null
+}

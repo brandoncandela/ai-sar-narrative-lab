@@ -1,0 +1,110 @@
+{
+ "case_id": "CASE-0264",
+ "prompt_version": "v1",
+ "model_requested": "claude-opus-5-5",
+ "model_served": "claude-opus-5-5",
+ "fallback_used": false,
+ "effort": null,
+ "generated_with": "claude-code-session",
+ "generated_at": "2026-12-09T13:44:09Z",
+ "stop_reason": null,
+ "usage": null,
+ "estimated_cost_usd": null,
+ "narrative": {
+  "who": [
+   {
+    "text": "Carmen H Lopez, born November 17, 1988, is a small business customer with a ZIP code of 32803 and a High risk rating.",
+    "citations": [
+     "KYC-00632272"
+    ]
+   },
+   {
+    "text": "She holds two accounts: account ending 5340 and account ending 1334.",
+    "citations": [
+     "KYC-00632272"
+    ]
+   }
+  ],
+  "what": [
+   {
+    "text": "The bank's transaction monitoring system flagged a high velocity peer to peer payment of $31,565.26.",
+    "citations": [
+     "ACT-260077"
+    ]
+   },
+   {
+    "text": "A legacy rules engine flagged $23,651.00 matching a check kiting pattern and $51,367.00 in round dollar wires, each over the rule's lookback window.",
+    "citations": [
+     "LEG-01742",
+     "LEG-01251"
+    ]
+   },
+   {
+    "text": "The three alerts total $106,583.26, which mixes a transaction amount with rule totals.",
+    "citations": [
+     "CASE-0264"
+    ]
+   }
+  ],
+  "when": [
+   {
+    "text": "All three alerts fell within seven weeks, from July 21, 2026 to September 8, 2026.",
+    "citations": [
+     "CASE-0264"
+    ]
+   },
+   {
+    "text": "The peer to peer payment was flagged on July 21, 2026, the check kiting pattern on August 11, 2026, and the round dollar wires on September 8, 2026.",
+    "citations": [
+     "ACT-260077",
+     "LEG-01742",
+     "LEG-01251"
+    ]
+   }
+  ],
+  "where": [
+   {
+    "text": "The peer to peer payment was tied to branch NYC03.",
+    "citations": [
+     "ACT-260077"
+    ]
+   },
+   {
+    "text": "The packet does not record a branch or account for the two legacy rules engine alerts.",
+    "citations": [
+     "LEG-01742",
+     "LEG-01251"
+    ]
+   }
+  ],
+  "why": [
+   {
+    "text": "A single peer to peer payment of $31,565.26 is large for that channel and may indicate funds moving quickly to or from third parties.",
+    "citations": [
+     "ACT-260077"
+    ]
+   },
+   {
+    "text": "A check kiting pattern of $23,651.00 suggests the customer may have drawn on uncollected funds by moving checks between accounts, and she holds two accounts at the bank.",
+    "citations": [
+     "LEG-01742",
+     "KYC-00632272"
+    ]
+   },
+   {
+    "text": "Round dollar wires of $51,367.00 in the weeks that followed are consistent with funds being moved out after they were built up, which is unusual for a small business rated High risk.",
+    "citations": [
+     "LEG-01251",
+     "KYC-00632272"
+    ]
+   }
+  ],
+  "open_questions": [
+   "Who received the round dollar wires, and where were they sent?",
+   "Were the checks in the kiting pattern drawn on the customer's own accounts at other banks?",
+   "Who was the counterparty to the large peer to peer payment?",
+   "What does the customer's business do, and does it explain this volume?"
+  ]
+ },
+ "error": null
+}
