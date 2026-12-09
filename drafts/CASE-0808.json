@@ -1,0 +1,106 @@
+{
+ "case_id": "CASE-0808",
+ "prompt_version": "v1",
+ "model_requested": "claude-opus-5-5",
+ "model_served": "claude-opus-5-5",
+ "fallback_used": false,
+ "effort": null,
+ "generated_with": "claude-code-session",
+ "generated_at": "2026-12-09T13:44:09Z",
+ "stop_reason": null,
+ "usage": null,
+ "estimated_cost_usd": null,
+ "narrative": {
+  "who": [
+   {
+    "text": "Anthony F Perez, born April 25, 1991, is a retail customer with a ZIP code of 32801 and a Medium risk rating.",
+    "citations": [
+     "KYC-00794651"
+    ]
+   },
+   {
+    "text": "He holds three accounts: account ending 7206, account ending 6136 and account ending 1422.",
+    "citations": [
+     "KYC-00794651"
+    ]
+   }
+  ],
+  "what": [
+   {
+    "text": "The bank's transaction monitoring system raised three alerts on the customer.",
+    "citations": [
+     "CASE-0808"
+    ]
+   },
+   {
+    "text": "It flagged two high velocity peer to peer payments, of $16,958.60 and $4,338.83, together $21,297.43.",
+    "citations": [
+     "ACT-261466",
+     "ACT-261587"
+    ]
+   },
+   {
+    "text": "It also flagged a dormant account reactivation transaction of $2,880.03.",
+    "citations": [
+     "ACT-260355"
+    ]
+   }
+  ],
+  "when": [
+   {
+    "text": "All three alerts were raised within two weeks, from May 21, 2026 to June 4, 2026.",
+    "citations": [
+     "CASE-0808"
+    ]
+   },
+   {
+    "text": "The first peer to peer payment was flagged on May 21, 2026, the dormant account transaction on May 31, 2026 and the second peer to peer payment on June 4, 2026.",
+    "citations": [
+     "ACT-261466",
+     "ACT-260355",
+     "ACT-261587"
+    ]
+   }
+  ],
+  "where": [
+   {
+    "text": "Each alert was tied to a different branch: NYC03 for the first peer to peer payment, MIA01 for the dormant account transaction and ORL01 for the second peer to peer payment.",
+    "citations": [
+     "ACT-261466",
+     "ACT-260355",
+     "ACT-261587"
+    ]
+   }
+  ],
+  "why": [
+   {
+    "text": "A peer to peer payment of $16,958.60 is large for that channel and for a retail customer.",
+    "citations": [
+     "ACT-261466",
+     "KYC-00794651"
+    ]
+   },
+   {
+    "text": "A dormant account becoming active again between two large peer to peer payments may indicate that the customer's accounts are being used to receive and pass on funds.",
+    "citations": [
+     "ACT-260355",
+     "ACT-261466",
+     "ACT-261587"
+    ]
+   },
+   {
+    "text": "Three alerts at three branches in two weeks is a burst of activity that is unusual for a retail customer and worth reporting.",
+    "citations": [
+     "CASE-0808",
+     "KYC-00794651"
+    ]
+   }
+  ],
+  "open_questions": [
+   "Who were the counterparties to the peer to peer payments?",
+   "Which account became active again, and who initiated the activity?",
+   "Were the peer to peer payments sent or received?"
+  ]
+ },
+ "error": null
+}

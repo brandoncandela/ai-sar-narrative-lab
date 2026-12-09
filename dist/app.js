@@ -134,9 +134,13 @@ function renderHero() {
     return el("div", {}, el("dt", { text: k }), dd);
   }));
   if (meta.drafts) {
-    $("#flow-model").textContent = `${modelName(meta.model)} at ${meta.effort} effort. Structured output forces who, what, when, where and why, with a citations list on every sentence.`;
+    const session = (meta.generated_with || {})["claude-code-session"] === meta.drafts;
+    $("#flow-model").textContent = session
+      ? `${modelName(meta.model)}, writing in a Claude Code session from the same instructions and evidence packet the API script sends. Each reply is checked against the output schema (who, what, when, where and why, with a citations list on every sentence) before it is saved.`
+      : `${modelName(meta.model)} at ${meta.effort} effort. Structured output forces who, what, when, where and why, with a citations list on every sentence.`;
     const cost = meta.usage.estimated_cost_usd ? ` Estimated API cost for all drafts: $${meta.usage.estimated_cost_usd.toFixed(2)}.` : "";
-    $("#footer-note").textContent = `Fictional bank, customers and alerts. Drafts generated with ${modelName(meta.model)} on ${day(meta.first_generated)}.${cost} Not a real SAR.`;
+    const how = session ? " in a Claude Code session, with no API call" : "";
+    $("#footer-note").textContent = `Fictional bank, customers and alerts. Drafts written by ${modelName(meta.model)} on ${day(meta.first_generated)}${how}.${cost} Not a real SAR.`;
   }
   $("#system-prompt").textContent = S.lab.system_prompt;
 }
@@ -273,7 +277,7 @@ function renderCase() {
   $("#case-kicker").textContent = `${c.case_id} · ${cap(c.primary_typology)}`;
   $("#case-verdict").replaceChildren(pill(verdictOf(c)));
   $("#draft-meta").textContent = c.draft
-    ? `Drafted by ${modelName(c.draft.model_served)}${c.draft.fallback_used ? " (fallback)" : ""} on ${day(c.draft.generated_at)} · ${num(c.draft.usage.output_tokens)} output tokens`
+    ? `Drafted by ${modelName(c.draft.model_served)}${c.draft.fallback_used ? " (fallback)" : ""}${c.draft.generated_with === "claude-code-session" ? " in a Claude Code session" : ""} on ${day(c.draft.generated_at)}${c.draft.usage ? ` · ${num(c.draft.usage.output_tokens)} output tokens` : ""}`
     : "Not drafted yet";
   renderNarrative();
   renderEvidence();

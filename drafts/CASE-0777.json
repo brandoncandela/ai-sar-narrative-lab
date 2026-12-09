@@ -1,0 +1,106 @@
+{
+ "case_id": "CASE-0777",
+ "prompt_version": "v1",
+ "model_requested": "claude-opus-5-5",
+ "model_served": "claude-opus-5-5",
+ "fallback_used": false,
+ "effort": null,
+ "generated_with": "claude-code-session",
+ "generated_at": "2026-12-09T13:44:09Z",
+ "stop_reason": null,
+ "usage": null,
+ "estimated_cost_usd": null,
+ "narrative": {
+  "who": [
+   {
+    "text": "Anthony A Sanchez, born May 1, 1982, is a retail customer with a ZIP code of 33156 and a Low risk rating.",
+    "citations": [
+     "KYC-00432675"
+    ]
+   },
+   {
+    "text": "He holds one account at the bank, account ending 3533.",
+    "citations": [
+     "KYC-00432675"
+    ]
+   }
+  ],
+  "what": [
+   {
+    "text": "A legacy rules engine flagged $69,117.00 in round dollar wires and $9,692.00 matching a check kiting pattern, each over the rule's lookback window.",
+    "citations": [
+     "LEG-01274",
+     "LEG-01162"
+    ]
+   },
+   {
+    "text": "The bank's transaction monitoring system flagged a high velocity peer to peer payment of $4,648.78.",
+    "citations": [
+     "ACT-260788"
+    ]
+   }
+  ],
+  "when": [
+   {
+    "text": "All three alerts were raised in under four weeks, from April 8, 2026 to May 4, 2026.",
+    "citations": [
+     "CASE-0777"
+    ]
+   },
+   {
+    "text": "The check kiting alert came first on April 8, 2026, the peer to peer payment on April 18, 2026, and the round dollar wire alert on May 4, 2026.",
+    "citations": [
+     "LEG-01162",
+     "ACT-260788",
+     "LEG-01274"
+    ]
+   }
+  ],
+  "where": [
+   {
+    "text": "The peer to peer payment was tied to branch MIA02.",
+    "citations": [
+     "ACT-260788"
+    ]
+   },
+   {
+    "text": "The packet does not record a branch for the two legacy rules engine alerts.",
+    "citations": [
+     "LEG-01162",
+     "LEG-01274"
+    ]
+   }
+  ],
+  "why": [
+   {
+    "text": "Round dollar wires of $69,117.00 are very large for a retail customer rated Low risk with a single account.",
+    "citations": [
+     "LEG-01274",
+     "KYC-00432675"
+    ]
+   },
+   {
+    "text": "A check kiting pattern of $9,692.00 and a peer to peer payment of $4,648.78 in the weeks before the wires are consistent with funds being built up from several sources and then sent out.",
+    "citations": [
+     "LEG-01162",
+     "ACT-260788",
+     "LEG-01274"
+    ]
+   },
+   {
+    "text": "Because the customer has only one account at the bank, the check kiting pattern may involve accounts at other banks.",
+    "citations": [
+     "LEG-01162",
+     "KYC-00432675"
+    ]
+   }
+  ],
+  "open_questions": [
+   "Who received the round dollar wires, and where were they sent?",
+   "What was the source of the funds wired out?",
+   "Which outside accounts were involved in the check kiting pattern?",
+   "Who was the counterparty to the peer to peer payment?"
+  ]
+ },
+ "error": null
+}

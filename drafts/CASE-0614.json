@@ -1,0 +1,115 @@
+{
+ "case_id": "CASE-0614",
+ "prompt_version": "v1",
+ "model_requested": "claude-opus-5-5",
+ "model_served": "claude-opus-5-5",
+ "fallback_used": false,
+ "effort": null,
+ "generated_with": "claude-code-session",
+ "generated_at": "2026-12-09T13:44:09Z",
+ "stop_reason": null,
+ "usage": null,
+ "estimated_cost_usd": null,
+ "narrative": {
+  "who": [
+   {
+    "text": "Luis M Gomez, born October 6, 1949, is a retail customer with a ZIP code of 07302 and a Low risk rating.",
+    "citations": [
+     "KYC-00235924"
+    ]
+   },
+   {
+    "text": "He holds one account at the bank, account ending 2535.",
+    "citations": [
+     "KYC-00235924"
+    ]
+   }
+  ],
+  "what": [
+   {
+    "text": "A legacy rules engine flagged $10,504.00 in cash deposits over its lookback window under a cash structuring rule.",
+    "citations": [
+     "LEG-00221"
+    ]
+   },
+   {
+    "text": "The bank's transaction monitoring system flagged a dormant account reactivation transaction of $4,271.13.",
+    "citations": [
+     "ACT-260857"
+    ]
+   },
+   {
+    "text": "The bank's fraud team referred the customer's account for suspected elder exploitation, with an estimated exposure of $4,984.00.",
+    "citations": [
+     "FR-4621"
+    ]
+   }
+  ],
+  "when": [
+   {
+    "text": "The cash structuring alert was raised on March 31, 2026.",
+    "citations": [
+     "LEG-00221"
+    ]
+   },
+   {
+    "text": "The dormant account alert followed on May 23, 2026, and the fraud team referral on July 10, 2026.",
+    "citations": [
+     "ACT-260857",
+     "FR-4621"
+    ]
+   }
+  ],
+  "where": [
+   {
+    "text": "The dormant account transaction took place at branch ORL01.",
+    "citations": [
+     "ACT-260857"
+    ]
+   },
+   {
+    "text": "The fraud team referral concerned account ending 2535, the customer's only account.",
+    "citations": [
+     "FR-4621",
+     "KYC-00235924"
+    ]
+   },
+   {
+    "text": "The packet does not record a branch for the cash structuring alert.",
+    "citations": [
+     "LEG-00221"
+    ]
+   }
+  ],
+  "why": [
+   {
+    "text": "The customer was born in 1949, and the fraud team referred his account for suspected elder exploitation, so he may be the victim of the activity rather than its source.",
+    "citations": [
+     "KYC-00235924",
+     "FR-4621"
+    ]
+   },
+   {
+    "text": "Cash deposits of $10,504.00 flagged by a structuring rule, followed by a dormant account becoming active again with a $4,271.13 transaction, are consistent with someone else using the account to place and move cash.",
+    "citations": [
+     "LEG-00221",
+     "ACT-260857"
+    ]
+   },
+   {
+    "text": "Taken together, the three alerts may indicate that an older customer's account is being exploited, which is worth reporting.",
+    "citations": [
+     "CASE-0614",
+     "FR-4621"
+    ]
+   }
+  ],
+  "open_questions": [
+   "Who made the cash deposits, and was the customer present?",
+   "Who is suspected of exploiting the customer, and do they have access to the account?",
+   "What was the transaction after the account became active again, and who initiated it?",
+   "What did the fraud team's review find?"
+  ]
+ },
+ "error": null
+}

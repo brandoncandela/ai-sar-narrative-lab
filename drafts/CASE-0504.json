@@ -1,0 +1,127 @@
+{
+ "case_id": "CASE-0504",
+ "prompt_version": "v1",
+ "model_requested": "claude-opus-5-5",
+ "model_served": "claude-opus-5-5",
+ "fallback_used": false,
+ "effort": null,
+ "generated_with": "claude-code-session",
+ "generated_at": "2026-12-09T13:44:09Z",
+ "stop_reason": null,
+ "usage": null,
+ "estimated_cost_usd": null,
+ "narrative": {
+  "who": [
+   {
+    "text": "Ana A Hernandez, born April 20, 1981, is a private banking customer with a ZIP code of 10023 and a Low risk rating.",
+    "citations": [
+     "KYC-00584818"
+    ]
+   },
+   {
+    "text": "She holds one account at the bank, account ending 9365.",
+    "citations": [
+     "KYC-00584818"
+    ]
+   }
+  ],
+  "what": [
+   {
+    "text": "Six alerts were raised on the customer by the bank's transaction monitoring system and a legacy rules engine.",
+    "citations": [
+     "CASE-0504"
+    ]
+   },
+   {
+    "text": "A legacy rules engine flagged two check kiting patterns, of $6,142.00 and $4,126.00, and $10,516.00 in round dollar wires, each over the rule's lookback window.",
+    "citations": [
+     "LEG-00445",
+     "LEG-00358",
+     "LEG-00542"
+    ]
+   },
+   {
+    "text": "The transaction monitoring system flagged a rapid movement of funds of $9,217.63, a transaction of $2,975.30 involving a high risk jurisdiction and a dormant account reactivation transaction of $3,230.44.",
+    "citations": [
+     "ACT-261839",
+     "ACT-261088",
+     "ACT-261403"
+    ]
+   }
+  ],
+  "when": [
+   {
+    "text": "The alerts span March 28, 2026 to September 28, 2026.",
+    "citations": [
+     "CASE-0504"
+    ]
+   },
+   {
+    "text": "The rapid movement alert on March 28, 2026 was followed by check kiting alerts on April 2, 2026 and June 27, 2026.",
+    "citations": [
+     "ACT-261839",
+     "LEG-00445",
+     "LEG-00358"
+    ]
+   },
+   {
+    "text": "The high risk jurisdiction alert was raised on July 12, 2026, the round dollar wire alert on September 21, 2026 and the dormant account alert on September 28, 2026.",
+    "citations": [
+     "ACT-261088",
+     "LEG-00542",
+     "ACT-261403"
+    ]
+   }
+  ],
+  "where": [
+   {
+    "text": "The rapid movement and dormant account transactions took place at branch MIA01, and the high risk jurisdiction transaction at branch MIA02.",
+    "citations": [
+     "ACT-261839",
+     "ACT-261403",
+     "ACT-261088"
+    ]
+   },
+   {
+    "text": "The packet does not record a branch for the three legacy rules engine alerts.",
+    "citations": [
+     "LEG-00445",
+     "LEG-00358",
+     "LEG-00542"
+    ]
+   }
+  ],
+  "why": [
+   {
+    "text": "Two check kiting patterns about three months apart, of $6,142.00 and $4,126.00, are unusual for a customer with a single account and may involve checks drawn on accounts at other banks.",
+    "citations": [
+     "LEG-00445",
+     "LEG-00358",
+     "KYC-00584818"
+    ]
+   },
+   {
+    "text": "A rapid movement of $9,217.63, a transaction involving a high risk jurisdiction and round dollar wires of $10,516.00 are consistent with funds being passed through the account rather than held.",
+    "citations": [
+     "ACT-261839",
+     "ACT-261088",
+     "LEG-00542"
+    ]
+   },
+   {
+    "text": "The pattern is out of line with a private banking customer rated Low risk, and a dormant account reactivation transaction of $3,230.44 at the end of the period adds to the concern.",
+    "citations": [
+     "KYC-00584818",
+     "ACT-261403"
+    ]
+   }
+  ],
+  "open_questions": [
+   "Which outside accounts and banks were involved in the check kiting patterns?",
+   "Which jurisdiction was involved in the July transaction, and who was the counterparty?",
+   "Who received the round dollar wires?",
+   "Where did the funds in the rapid movement transaction come from and go to?"
+  ]
+ },
+ "error": null
+}

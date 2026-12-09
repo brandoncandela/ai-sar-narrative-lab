@@ -1,0 +1,109 @@
+{
+ "case_id": "CASE-0493",
+ "prompt_version": "v1",
+ "model_requested": "claude-opus-5-5",
+ "model_served": "claude-opus-5-5",
+ "fallback_used": false,
+ "effort": null,
+ "generated_with": "claude-code-session",
+ "generated_at": "2026-12-09T13:44:09Z",
+ "stop_reason": null,
+ "usage": null,
+ "estimated_cost_usd": null,
+ "narrative": {
+  "who": [
+   {
+    "text": "Paula P Lee, born October 11, 1980, is a retail customer with a ZIP code of 33131 and a Medium risk rating.",
+    "citations": [
+     "KYC-00015525"
+    ]
+   },
+   {
+    "text": "She holds three accounts: account ending 9580, account ending 2593 and account ending 9390.",
+    "citations": [
+     "KYC-00015525"
+    ]
+   }
+  ],
+  "what": [
+   {
+    "text": "A legacy rules engine flagged $19,637.00 in funnel account deposits and $5,318.00 matching a check kiting pattern, each over the rule's lookback window.",
+    "citations": [
+     "LEG-01681",
+     "LEG-00159"
+    ]
+   },
+   {
+    "text": "The bank's transaction monitoring system later flagged a dormant account reactivation transaction of $8,886.59.",
+    "citations": [
+     "ACT-260920"
+    ]
+   },
+   {
+    "text": "The three alerts total $33,841.59, combining two rule totals and one transaction amount.",
+    "citations": [
+     "CASE-0493"
+    ]
+   }
+  ],
+  "when": [
+   {
+    "text": "The funnel account alert was raised on June 18, 2026 and the check kiting alert eleven days later, on June 29, 2026.",
+    "citations": [
+     "LEG-01681",
+     "LEG-00159"
+    ]
+   },
+   {
+    "text": "The dormant account alert followed on October 24, 2026, about four months later.",
+    "citations": [
+     "ACT-260920"
+    ]
+   }
+  ],
+  "where": [
+   {
+    "text": "The dormant account transaction took place at branch ORL01.",
+    "citations": [
+     "ACT-260920"
+    ]
+   },
+   {
+    "text": "The packet does not record a branch or account for the two legacy rules engine alerts.",
+    "citations": [
+     "LEG-01681",
+     "LEG-00159"
+    ]
+   }
+  ],
+  "why": [
+   {
+    "text": "Funnel account deposits of $19,637.00 for a retail customer may indicate that the account collects funds from several people, which is not typical of a personal account.",
+    "citations": [
+     "LEG-01681",
+     "KYC-00015525"
+    ]
+   },
+   {
+    "text": "A check kiting pattern of $5,318.00 soon after is consistent with drawing on uncollected funds across the customer's three accounts.",
+    "citations": [
+     "LEG-00159",
+     "KYC-00015525"
+    ]
+   },
+   {
+    "text": "A dormant account becoming active again with a $8,886.59 transaction months later suggests the accounts may be used in bursts, which is worth reporting alongside the earlier alerts.",
+    "citations": [
+     "ACT-260920",
+     "CASE-0493"
+    ]
+   }
+  ],
+  "open_questions": [
+   "Who made the funnel account deposits, and where were they made?",
+   "Which accounts were involved in the check kiting pattern?",
+   "Which account became active again, and what was the transaction for?"
+  ]
+ },
+ "error": null
+}

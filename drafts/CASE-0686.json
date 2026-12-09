@@ -1,0 +1,118 @@
+{
+ "case_id": "CASE-0686",
+ "prompt_version": "v1",
+ "model_requested": "claude-opus-5-5",
+ "model_served": "claude-opus-5-5",
+ "fallback_used": false,
+ "effort": null,
+ "generated_with": "claude-code-session",
+ "generated_at": "2026-12-09T13:44:09Z",
+ "stop_reason": null,
+ "usage": null,
+ "estimated_cost_usd": null,
+ "narrative": {
+  "who": [
+   {
+    "text": "Daniel W Sanchez, born June 14, 1963, is a small business customer with a ZIP code of 33156 and a Low risk rating.",
+    "citations": [
+     "KYC-00156921"
+    ]
+   },
+   {
+    "text": "He holds three accounts: account ending 4047, account ending 5923 and account ending 7856.",
+    "citations": [
+     "KYC-00156921"
+    ]
+   }
+  ],
+  "what": [
+   {
+    "text": "The bank's transaction monitoring system flagged two large cash transactions, of $25,429.34 and $5,149.73, together $30,579.07.",
+    "citations": [
+     "ACT-262745",
+     "ACT-263222"
+    ]
+   },
+   {
+    "text": "It also flagged a rapid movement of funds of $2,281.61.",
+    "citations": [
+     "ACT-260226"
+    ]
+   },
+   {
+    "text": "A legacy rules engine flagged $9,275.00 in round dollar wires over its lookback window.",
+    "citations": [
+     "LEG-01516"
+    ]
+   }
+  ],
+  "when": [
+   {
+    "text": "The alerts span April 3, 2026 to August 10, 2026.",
+    "citations": [
+     "CASE-0686"
+    ]
+   },
+   {
+    "text": "The large cash transactions were flagged on April 3, 2026 and April 24, 2026, three weeks apart.",
+    "citations": [
+     "ACT-262745",
+     "ACT-263222"
+    ]
+   },
+   {
+    "text": "The rapid movement alert followed on August 5, 2026 and the round dollar wire alert on August 10, 2026.",
+    "citations": [
+     "ACT-260226",
+     "LEG-01516"
+    ]
+   }
+  ],
+  "where": [
+   {
+    "text": "The larger cash transaction took place at branch ORL01, and the smaller cash transaction and the rapid movement transaction at branch MIA02.",
+    "citations": [
+     "ACT-262745",
+     "ACT-263222",
+     "ACT-260226"
+    ]
+   },
+   {
+    "text": "The packet does not record a branch for the round dollar wire alert.",
+    "citations": [
+     "LEG-01516"
+    ]
+   }
+  ],
+  "why": [
+   {
+    "text": "A single cash transaction of $25,429.34 is large for a small business rated Low risk, and a second cash transaction at a different branch three weeks later adds to the concern.",
+    "citations": [
+     "ACT-262745",
+     "ACT-263222",
+     "KYC-00156921"
+    ]
+   },
+   {
+    "text": "A rapid movement of $2,281.61 and round dollar wires of $9,275.00 within five days of each other are consistent with funds being moved on soon after they arrived.",
+    "citations": [
+     "ACT-260226",
+     "LEG-01516"
+    ]
+   },
+   {
+    "text": "Using more than one branch for cash may indicate an effort to avoid drawing attention at any single location.",
+    "citations": [
+     "ACT-262745",
+     "ACT-263222"
+    ]
+   }
+  ],
+  "open_questions": [
+   "Were the cash transactions deposits or withdrawals, and what was the source or purpose of the cash?",
+   "What does the customer's business do, and is it cash intensive?",
+   "Who received the round dollar wires?"
+  ]
+ },
+ "error": null
+}

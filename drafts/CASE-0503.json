@@ -1,0 +1,109 @@
+{
+ "case_id": "CASE-0503",
+ "prompt_version": "v1",
+ "model_requested": "claude-opus-5-5",
+ "model_served": "claude-opus-5-5",
+ "fallback_used": false,
+ "effort": null,
+ "generated_with": "claude-code-session",
+ "generated_at": "2026-12-09T13:44:09Z",
+ "stop_reason": null,
+ "usage": null,
+ "estimated_cost_usd": null,
+ "narrative": {
+  "who": [
+   {
+    "text": "Raymond C Moore, born January 5, 1960, is a small business customer with a ZIP code of 10023 and a Medium risk rating.",
+    "citations": [
+     "KYC-00217878"
+    ]
+   },
+   {
+    "text": "He holds one account at the bank, account ending 5052.",
+    "citations": [
+     "KYC-00217878"
+    ]
+   }
+  ],
+  "what": [
+   {
+    "text": "The bank's transaction monitoring system flagged a high velocity peer to peer payment of $15,069.09 and a dormant account reactivation transaction of $3,516.49.",
+    "citations": [
+     "ACT-262574",
+     "ACT-263092"
+    ]
+   },
+   {
+    "text": "A legacy rules engine flagged $2,831.00 matching a check kiting pattern over its lookback window.",
+    "citations": [
+     "LEG-01568"
+    ]
+   },
+   {
+    "text": "The three alerts total $21,416.58, combining two transaction amounts and one rule total.",
+    "citations": [
+     "CASE-0503"
+    ]
+   }
+  ],
+  "when": [
+   {
+    "text": "The peer to peer payment was flagged on March 20, 2026.",
+    "citations": [
+     "ACT-262574"
+    ]
+   },
+   {
+    "text": "The dormant account alert followed on June 26, 2026, and the check kiting alert on July 14, 2026.",
+    "citations": [
+     "ACT-263092",
+     "LEG-01568"
+    ]
+   }
+  ],
+  "where": [
+   {
+    "text": "Both transaction monitoring alerts were tied to branch MIA02.",
+    "citations": [
+     "ACT-262574",
+     "ACT-263092"
+    ]
+   },
+   {
+    "text": "The packet does not record a branch for the check kiting alert.",
+    "citations": [
+     "LEG-01568"
+    ]
+   }
+  ],
+  "why": [
+   {
+    "text": "A peer to peer payment of $15,069.09 is large for that channel and unusual for a small business with a single account.",
+    "citations": [
+     "ACT-262574",
+     "KYC-00217878"
+    ]
+   },
+   {
+    "text": "The account becoming active again with a $3,516.49 transaction, followed weeks later by a check kiting pattern of $2,831.00, may indicate the account is being used in bursts to move funds or draw on uncollected checks.",
+    "citations": [
+     "ACT-263092",
+     "LEG-01568"
+    ]
+   },
+   {
+    "text": "Because the customer holds only one account at the bank, the check kiting pattern may involve accounts at other banks.",
+    "citations": [
+     "LEG-01568",
+     "KYC-00217878"
+    ]
+   }
+  ],
+  "open_questions": [
+   "Who was the counterparty to the large peer to peer payment, and what was it for?",
+   "Which outside accounts were involved in the check kiting pattern?",
+   "Why was the account dormant, and who made it active again?"
+  ]
+ },
+ "error": null
+}

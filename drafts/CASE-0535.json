@@ -1,0 +1,124 @@
+{
+ "case_id": "CASE-0535",
+ "prompt_version": "v1",
+ "model_requested": "claude-opus-5-5",
+ "model_served": "claude-opus-5-5",
+ "fallback_used": false,
+ "effort": null,
+ "generated_with": "claude-code-session",
+ "generated_at": "2026-12-09T13:44:09Z",
+ "stop_reason": null,
+ "usage": null,
+ "estimated_cost_usd": null,
+ "narrative": {
+  "who": [
+   {
+    "text": "Monica D Jones, born July 23, 1983, is a small business customer with a ZIP code of 33156 and a Low risk rating.",
+    "citations": [
+     "KYC-00815685"
+    ]
+   },
+   {
+    "text": "She holds three accounts: account ending 5892, account ending 6596 and account ending 4822.",
+    "citations": [
+     "KYC-00815685"
+    ]
+   }
+  ],
+  "what": [
+   {
+    "text": "Two alerts involved a high risk jurisdiction: the transaction monitoring system flagged a transaction of $10,612.48, and a legacy rule flagged $19,136.00 in wires to a high risk jurisdiction over its lookback window.",
+    "citations": [
+     "ACT-260283",
+     "LEG-00625"
+    ]
+   },
+   {
+    "text": "The bank's fraud team referred the customer for suspected elder exploitation with an estimated exposure of $4,042.00.",
+    "citations": [
+     "FR-4774"
+    ]
+   },
+   {
+    "text": "A legacy rule also flagged $7,764.00 matching a check kiting pattern over its lookback window.",
+    "citations": [
+     "LEG-01429"
+    ]
+   }
+  ],
+  "when": [
+   {
+    "text": "All four alerts were raised in under three weeks, from April 30, 2026 to May 19, 2026.",
+    "citations": [
+     "CASE-0535"
+    ]
+   },
+   {
+    "text": "The high risk jurisdiction transaction was flagged on April 30, 2026 and the wire alert on May 10, 2026.",
+    "citations": [
+     "ACT-260283",
+     "LEG-00625"
+    ]
+   },
+   {
+    "text": "The fraud team referral followed on May 11, 2026, and the check kiting alert on May 19, 2026.",
+    "citations": [
+     "FR-4774",
+     "LEG-01429"
+    ]
+   }
+  ],
+  "where": [
+   {
+    "text": "The high risk jurisdiction transaction was tied to branch NYC03.",
+    "citations": [
+     "ACT-260283"
+    ]
+   },
+   {
+    "text": "The fraud team referral concerned account ending 4822.",
+    "citations": [
+     "FR-4774"
+    ]
+   },
+   {
+    "text": "The packet does not record a branch for the two legacy rules engine alerts.",
+    "citations": [
+     "LEG-00625",
+     "LEG-01429"
+    ]
+   }
+  ],
+  "why": [
+   {
+    "text": "Activity involving a high risk jurisdiction totaled $29,748.48 across two alerts in ten days, which is unusual for a small business rated Low risk.",
+    "citations": [
+     "ACT-260283",
+     "LEG-00625",
+     "KYC-00815685"
+    ]
+   },
+   {
+    "text": "The fraud team's referral for suspected elder exploitation, made the day after the wire alert, raises the possibility that the funds moving to the high risk jurisdiction came from a vulnerable person.",
+    "citations": [
+     "FR-4774",
+     "LEG-00625"
+    ]
+   },
+   {
+    "text": "A check kiting pattern of $7,764.00 days later is consistent with drawing on uncollected funds across the customer's accounts.",
+    "citations": [
+     "LEG-01429",
+     "KYC-00815685"
+    ]
+   }
+  ],
+  "open_questions": [
+   "Who is the possible victim in the elder exploitation referral, and what is their relationship to the customer?",
+   "Which jurisdiction received the wires, and who were the beneficiaries?",
+   "Were the funds in the high risk jurisdiction activity linked to the account named in the fraud referral?",
+   "Which accounts were involved in the check kiting pattern?"
+  ]
+ },
+ "error": null
+}

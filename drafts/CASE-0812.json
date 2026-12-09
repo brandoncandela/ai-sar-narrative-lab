@@ -1,0 +1,110 @@
+{
+ "case_id": "CASE-0812",
+ "prompt_version": "v1",
+ "model_requested": "claude-opus-5-5",
+ "model_served": "claude-opus-5-5",
+ "fallback_used": false,
+ "effort": null,
+ "generated_with": "claude-code-session",
+ "generated_at": "2026-12-09T13:44:09Z",
+ "stop_reason": null,
+ "usage": null,
+ "estimated_cost_usd": null,
+ "narrative": {
+  "who": [
+   {
+    "text": "Elena T Williams, born February 28, 1997, is a retail customer with a ZIP code of 10016 and a Low risk rating.",
+    "citations": [
+     "KYC-00155657"
+    ]
+   },
+   {
+    "text": "She holds two accounts: account ending 7217 and account ending 2333.",
+    "citations": [
+     "KYC-00155657"
+    ]
+   }
+  ],
+  "what": [
+   {
+    "text": "The bank's transaction monitoring system flagged a cash transaction of $22,306.68 under a cash structuring scenario.",
+    "citations": [
+     "ACT-260506"
+    ]
+   },
+   {
+    "text": "A legacy rules engine flagged $52,096.00 in wires to a high risk jurisdiction and $12,419.00 matching a check kiting pattern, each over the rule's lookback window.",
+    "citations": [
+     "LEG-00074",
+     "LEG-00978"
+    ]
+   },
+   {
+    "text": "The three alerts total $86,821.68, which mixes a transaction amount with rule totals.",
+    "citations": [
+     "CASE-0812"
+    ]
+   }
+  ],
+  "when": [
+   {
+    "text": "The structuring alert was raised on August 2, 2026.",
+    "citations": [
+     "ACT-260506"
+    ]
+   },
+   {
+    "text": "The high risk jurisdiction wire alert followed on October 7, 2026 and the check kiting alert two days later, on October 9, 2026.",
+    "citations": [
+     "LEG-00074",
+     "LEG-00978"
+    ]
+   }
+  ],
+  "where": [
+   {
+    "text": "The structuring transaction took place at branch MIA01.",
+    "citations": [
+     "ACT-260506"
+    ]
+   },
+   {
+    "text": "The packet does not record a branch for the two legacy rules engine alerts.",
+    "citations": [
+     "LEG-00074",
+     "LEG-00978"
+    ]
+   }
+  ],
+  "why": [
+   {
+    "text": "Wires of $52,096.00 to a high risk jurisdiction are very large for a retail customer rated Low risk.",
+    "citations": [
+     "LEG-00074",
+     "KYC-00155657"
+    ]
+   },
+   {
+    "text": "A cash transaction of $22,306.68 flagged for structuring about two months earlier is consistent with cash being placed into the accounts before funds were sent to a high risk jurisdiction.",
+    "citations": [
+     "ACT-260506",
+     "LEG-00074"
+    ]
+   },
+   {
+    "text": "A check kiting pattern of $12,419.00 two days after the wire alert may indicate an attempt to draw on uncollected funds around the time of the wires.",
+    "citations": [
+     "LEG-00978",
+     "LEG-00074"
+    ]
+   }
+  ],
+  "open_questions": [
+   "What was the source of the cash, and was it brought in across several visits?",
+   "Which jurisdiction received the wires, and who were the beneficiaries?",
+   "Which accounts were involved in the check kiting pattern?",
+   "What is the customer's occupation and expected income?"
+  ]
+ },
+ "error": null
+}

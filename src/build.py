@@ -35,9 +35,16 @@ def build(root: Path = ROOT) -> dict:
     fault_report = faults.run({cid: d.get("narrative") for cid, d in drafts.items()}, packets)
     reviews = review.disagreements(review.load_log(root / "reviews" / "review_log.json"), drafts, evaluations, packets)
 
-    usage = {"input_tokens": sum(d["usage"]["input_tokens"] for d in drafts.values()),
-             "output_tokens": sum(d["usage"]["output_tokens"] for d in drafts.values()),
-             "estimated_cost_usd": round(sum(d.get("estimated_cost_usd") or 0 for d in drafts.values()), 2)}
+    # Drafts written in a Claude Code session made no API call, so they carry no usage or cost.
+    billed = [d for d in drafts.values() if d.get("usage")]
+    usage = {"api_drafts": len(billed),
+             "input_tokens": sum(d["usage"]["input_tokens"] for d in billed),
+             "output_tokens": sum(d["usage"]["output_tokens"] for d in billed),
+             "estimated_cost_usd": round(sum(d.get("estimated_cost_usd") or 0 for d in billed), 2)}
+    generated_with = {}
+    for d in drafts.values():
+        way = d.get("generated_with", "api")
+        generated_with[way] = generated_with.get(way, 0) + 1
     stamps = sorted(d["generated_at"] for d in drafts.values())
     cases = []
     for cid, packet in packets.items():
@@ -52,6 +59,7 @@ def build(root: Path = ROOT) -> dict:
                 "narrative": d.get("narrative"),
                 "model_served": d["model_served"],
                 "fallback_used": d.get("fallback_used", False),
+                "generated_with": d.get("generated_with", "api"),
                 "stop_reason": d["stop_reason"],
                 "error": d.get("error"),
                 "generated_at": d["generated_at"],
@@ -63,7 +71,7 @@ def build(root: Path = ROOT) -> dict:
     lab = {
         "meta": {
             "model": prompt.MODEL,
-            "effort": prompt.EFFORT,
+            "effort": prompt.EFFORT if billed else None,  # effort is an API setting
             "prompt_version": prompt.PROMPT_VERSION,
             "drafts": len(drafts),
             "cases": len(packets),
@@ -73,6 +81,7 @@ def build(root: Path = ROOT) -> dict:
             "first_generated": stamps[0] if stamps else None,
             "last_generated": stamps[-1] if stamps else None,
             "fallbacks_used": sum(1 for d in drafts.values() if d.get("fallback_used")),
+            "generated_with": generated_with,
             "usage": usage,
         },
         "system_prompt": prompt.SYSTEM_PROMPT,
